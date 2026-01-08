@@ -16,9 +16,15 @@ const skillsData = {
     ],
     backend: [
         { name: 'Node.js', level: 75 },
-        { name: 'Python', level: 70 },
+        { name: 'Python', level: 85 },
         { name: 'Git/GitHub', level: 85 },
-        { name: 'Figma', level: 80 }
+        { name: 'PostgreSQL/MongoDB', level: 80 }
+    ],
+    ai_ml: [
+        { name: 'TensorFlow / Keras', level: 70 },
+        { name: 'PyTorch', level: 65 },
+        { name: 'OpenCV', level: 75 },
+        { name: 'LLMs', level: 80 }
     ]
 };
 
@@ -74,6 +80,11 @@ function renderSkills() {
     }
     if (backendContainer) {
         backendContainer.innerHTML = skillsData.backend.map(createSkillItem).join('');
+    }
+
+    const aiContainer = document.getElementById('ai-skills');
+    if (aiContainer) {
+        aiContainer.innerHTML = skillsData.ai_ml.map(createSkillItem).join('');
     }
 }
 
